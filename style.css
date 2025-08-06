@@ -132,3 +132,51 @@ body {
 .hide {
   display: none;
 }
+/* Style the container */
+.container {
+  text-align: center;
+  margin-top: 50px;
+}
+
+/* Common button styles */
+button {
+  padding: 12px 25px;
+  margin: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* Style for Tap the Button */
+.btn-country {
+  background-color: #4caf50; /* Green */
+  color: white;
+}
+
+.btn-country:hover {
+  background-color: #45a049;
+}
+
+/* Style for Reload button */
+.btn-reload {
+  background-color: #2196f3; /* Blue */
+  color: white;
+}
+
+.btn-reload:hover {
+  background-color: #1976d2;
+}
+
+/* Optional: style for the error message */
+.error {
+  color: red;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.hide {
+  display: none;
+}
